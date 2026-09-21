@@ -2,97 +2,94 @@
 
 # 👋 Hi, I'm Aadi Sai Saketh
 
-### CSE (AI/ML) Student • Python Developer • ML & Cybersecurity Enthusiast
+### CSE (AI/ML) Student | Python Developer | ML & Cybersecurity Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00AEEF&center=true&vCenter=true&width=650&lines=Building+Real-World+Projects;Learning+Machine+Learning;Practicing+Data+Structures+%26+Algorithms;Exploring+Cybersecurity;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning;Python+Developer;Data+Structures+%26+Algorithms;Cybersecurity+Enthusiast;Always+Learning+%26+Building" />
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-aadi256123-181717?style=for-the-badge&logo=github)](https://github.com/aadi256123)
+<a href="https://github.com/aadi256123">
+<img src="https://img.shields.io/badge/GitHub-aadi256123-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, interested in building practical software and intelligent systems.
+I'm a **Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning**.
 
-- 🎓 CSE — **Artificial Intelligence & Machine Learning**
-- 🐍 Strong interest in **Python**
-- 🤖 Learning **Machine Learning & Deep Learning**
-- 🧠 Practicing **Data Structures & Algorithms**
-- 🔐 Exploring **Cybersecurity**
-- 🛠️ Building real-world academic and personal projects
-- 📚 Preparing for **GATE CS**
-- 💼 Working toward **internship and placement opportunities**
-- 🌱 Currently focused on becoming a stronger problem solver and developer
+I enjoy building practical projects and learning how technology can be used to solve real-world problems.
+
+- 🎓 CSE — Artificial Intelligence & Machine Learning
+- 🐍 Python Developer
+- 🤖 Interested in Machine Learning & Deep Learning
+- 🧠 Practicing Data Structures & Algorithms
+- 🔐 Exploring Cybersecurity
+- 💻 Building real-world software projects
+- 📚 Preparing for GATE CS
+- 🚀 Looking for opportunities to learn, build, and grow
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-### 👨‍💻 Languages
+### Languages
 
-<p align="left">
-
+<p>
 <img src="https://skillicons.dev/icons?i=python,c,js" />
-
 </p>
 
-### 🤖 AI / Machine Learning
+### Machine Learning & Data Science
 
-<p align="left">
-
+<p>
 <img src="https://skillicons.dev/icons?i=pytorch" />
-
 </p>
 
 <p>
-
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-
 </p>
 
-### 🌐 Web & Backend
+### Web & Backend
 
-<p align="left">
-
+<p>
 <img src="https://skillicons.dev/icons?i=html,css,js,fastapi" />
-
 </p>
 
-### 🗄️ Database & Development Tools
+### Tools & Databases
 
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,git,github,vscode" />
-
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postgresql,mysql" />
 </p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
+
 <td width="50%">
 
 ### 🚗 Driver Drowsiness Detection
 
-Deep-learning based driver monitoring system that detects whether a driver's eyes are open or closed.
+A deep-learning based system that detects driver eye states and identifies potential drowsiness.
 
-**Tech:** Python • PyTorch • CNN • OpenCV
+**Technologies**
+
+`Python` `PyTorch` `CNN` `OpenCV`
 
 **Highlights**
-- CNN-based eye-state classification
-- ~**89.85% test accuracy**
+
+- Eye-state classification
+- ~89.85% test accuracy
 - Real-time camera detection
 - Drowsiness timer
-- Audio alarm system
+- Audio alert system
 
 </td>
 
@@ -100,31 +97,39 @@ Deep-learning based driver monitoring system that detects whether a driver's eye
 
 ### 🛡️ Sentinel
 
-Cybersecurity-focused URL security scanner designed to identify potentially unsafe websites.
+A cybersecurity-focused URL security scanner designed to analyze websites for potential security risks.
 
-**Tech:** Python • FastAPI • PostgreSQL
+**Technologies**
+
+`Python` `FastAPI` `PostgreSQL`
 
 **Features**
+
 - SSL/TLS inspection
 - Domain intelligence
 - URL reputation
-- Security headers
-- Security risk analysis
+- Security header analysis
+- Risk analysis
 - Scan reports
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%">
 
 ### 🎓 Virtual Classroom Platform
 
-Web application for managing virtual classroom functionality.
+A web application for managing virtual classroom functionality.
 
-**Tech:** HTML • CSS • JavaScript • Git
+**Technologies**
+
+`HTML` `CSS` `JavaScript` `Git`
 
 **Features**
+
 - Student registration
 - Student login
 - Teacher login
@@ -137,87 +142,116 @@ Web application for managing virtual classroom functionality.
 
 ### 🎫 Student Event Management System
 
-Web application for students to discover and view college events.
+A web application that allows students to view and explore college events.
 
-**Tech:** HTML • CSS • JavaScript
+**Technologies**
 
-**Focus**
+`HTML` `CSS` `JavaScript`
+
+**Features**
+
 - Event listing
-- Clean interface
-- Feature-based Git workflow
-- Branching & pull requests
+- Simple and clean UI
+- Git branching workflow
+- Pull requests
 - Agile development
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=aadi256123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170"
+src="https://github-readme-stats.vercel.app/api?username=aadi256123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadi256123&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadi256123&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-# 🔥 Contribution Streak
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=aadi256123&theme=tokyonight&hide_border=true" />
+<img
+src="https://streak-stats.demolab.com/?user=aadi256123&theme=tokyonight&hide_border=true"
+alt="GitHub Contribution Streak"
+/>
 
 </div>
 
 ---
 
-# 📈 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadi256123&theme=tokyo-night&hide_border=true&area=true" />
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=aadi256123&theme=tokyo-night&hide_border=true&area=true"
+alt="GitHub Activity Graph"
+/>
 
 </div>
 
 ---
 
-# 🧠 Currently Learning
+## 🧠 Currently Learning
 
 | Area | Focus |
 |---|---|
-| 🧩 DSA | Arrays • Recursion • Sorting • Dynamic Programming • Graphs |
-| 🤖 ML | Supervised Learning • Model Evaluation • Feature Engineering |
-| 🧠 Deep Learning | CNNs • Computer Vision • PyTorch |
-| 🔐 Cybersecurity | Web Security • URL Analysis • Security Fundamentals |
-| 🌐 Development | APIs • Backend Development • Git/GitHub |
-| 📚 GATE CS | Core CS fundamentals & problem solving |
+| 🧩 DSA | Arrays, Recursion, Sorting, Dynamic Programming, Graphs |
+| 🤖 Machine Learning | Supervised Learning, Evaluation, Feature Engineering |
+| 🧠 Deep Learning | CNNs, Computer Vision, PyTorch |
+| 🔐 Cybersecurity | Web Security, URL Analysis, Security Fundamentals |
+| 🌐 Development | APIs, Backend Development, Git & GitHub |
+| 📚 GATE CS | Core Computer Science & Problem Solving |
 
 ---
 
-# 🎯 2026–27 Goals
+## 🎯 Current Goals
 
-- ☐ Strengthen Data Structures & Algorithms
-- ☐ Build advanced Machine Learning projects
-- ☐ Improve Deep Learning & Computer Vision skills
-- ☐ Develop stronger Cybersecurity fundamentals
-- ☐ Build and deploy real-world applications
-- ☐ Contribute to Open Source
-- ☐ Prepare for GATE CS
-- ☐ Secure a strong internship opportunity
+- 🧠 Strengthen Data Structures & Algorithms
+- 🤖 Build practical Machine Learning projects
+- 🧠 Improve Deep Learning & Computer Vision skills
+- 🔐 Develop stronger Cybersecurity fundamentals
+- 🌐 Build and deploy real-world applications
+- 💼 Prepare for internships and placements
+- 📚 Prepare for GATE CS
+- 🤝 Contribute to open-source projects
 
 ---
 
-# 🏆 What I Like Building
+## 📫 Connect With Me
 
-```text
-🤖 Machine Learning Systems
-🔐 Cybersecurity Applications
-🧠 AI & Computer Vision Projects
-🌐 Backend Applications
-📊 Data-Driven Solutions
-🛠️ Developer Tools
+<div align="center">
+
+<a href="https://github.com/aadi256123">
+<img src="https://img.shields.io/badge/GitHub-aadi256123-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn when ready -->
+<!--
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+-->
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learn • Build • Solve • Improve
+
+**Thanks for visiting my profile!** ⭐
+
+</div>
